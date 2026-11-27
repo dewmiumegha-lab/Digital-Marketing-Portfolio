@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dewmi Umegha – Digital Marketing Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0b17;--surf:#171329;--surf2:#1f1a38;--line:#2d2750;--text:#f3efff;--muted:#a9a1c9;--hot:#ff5c8a;--glow:#7c5cff;--sun:#ffc857;--ice:#5ee6ff;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;overflow-x:hidden;
+background-image:radial-gradient(60rem 40rem at 85% -10%,rgba(124,92,255,.28),transparent 60%),radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:auto,28px 28px}
+.wrap{width:100%;max-width:none;margin:0;padding:0 clamp(18px,4vw,64px)}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;margin:0;line-height:1.1}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:72px 0 48px}
+h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;letter-spacing:-.03em}
+h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--hot)}
+.lead{color:var(--muted);font-size:1.1rem;max-width:34ch;margin:20px 0 26px}
+.funnel{width:100%;max-width:380px;justify-self:center;filter:drop-shadow(0 0 40px rgba(124,92,255,.45))}
+.funnel .l{opacity:0;animation:rise .7s ease-out forwards}
+.funnel .l:nth-child(2){animation-delay:.25s}.funnel .l:nth-child(3){animation-delay:.5s}.funnel .l:nth-child(4){animation-delay:.75s}
+@keyframes rise{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.funnel .l{animation:none;opacity:1}}
+section{padding:36px 0}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;letter-spacing:-.02em;margin-bottom:22px}
+.dip{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--surf2),var(--surf));border:1px solid var(--line);border-radius:26px;padding:28px 30px}
+.dip h3{font-size:1.5rem}
+.dip p{margin:6px 0 0;color:var(--muted)}
+.dip .n{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:3.4rem;color:var(--ice);line-height:1}
+.dip .n small{display:block;font-family:"DM Sans",sans-serif;font-weight:400;font-size:.9rem;color:var(--muted)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.b{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:22px;grid-column:span 2;border-top:3px solid var(--c,var(--glow))}
+.b.w3{grid-column:span 3}.b.w4{grid-column:span 4;border-radius:24px}
+.b h3{font-size:1.15rem;margin-bottom:10px}
+.b ul{margin:0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.b li{margin:3px 0}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.cert{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:22px;transition:transform .2s,border-color .2s}
+.cert:hover{transform:translateY(-4px);border-color:var(--c)}
+.cert i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--c);color:#0d0b17;font:800 1.3rem "Bricolage Grotesque",sans-serif;font-style:normal;margin-bottom:14px}
+.cert h3{font-size:1.1rem}
+.cert p{margin:4px 0 0;color:var(--muted);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--surf2);border:1px solid var(--line);border-radius:12px;padding:9px 16px;font-size:.95rem}
+.chips span:nth-child(3n+1){border-color:var(--hot)}.chips span:nth-child(3n+2){border-color:var(--glow)}.chips span:nth-child(3n){border-color:var(--ice)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.svc .b{grid-column:auto}
+.experience-card{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 28px;border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:20px;background:linear-gradient(120deg,var(--surf2),var(--surf))}
+.experience-card h3{font-size:1.35rem}
+.experience-card p{margin:8px 0 0;color:var(--muted)}
+.experience-status{flex:none;border:1px solid rgba(94,230,255,.35);border-radius:999px;background:rgba(94,230,255,.08);padding:7px 14px;color:var(--ice);font-size:.85rem;font-weight:500}
+.campaign-case{border:1px solid var(--line);border-radius:26px;background:linear-gradient(120deg,var(--surf2),var(--surf));padding:clamp(22px,4vw,36px)}
+.campaign-case h3{font-size:clamp(1.2rem,2.5vw,1.5rem)}
+.campaign-meta{margin:10px 0 22px;color:var(--muted)}
+.campaign-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.campaign-stat{border:1px solid var(--line);border-radius:16px;background:var(--bg);padding:16px 18px}
+.campaign-stat strong{display:block;color:var(--stat-color,var(--ice));font:800 1.8rem "Bricolage Grotesque",sans-serif}
+.campaign-stat span{color:var(--muted);font-size:.9rem}
+.campaign-source{margin:18px 0 0;color:var(--muted);font-size:.85rem}
+.campaign-evidence{margin:24px 0 0}
+.campaign-evidence img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px}
+.campaign-evidence figcaption{margin-top:8px;color:var(--muted);font-size:.85rem}
+.b p{margin:0;color:var(--muted);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.step{padding:6px 0 6px 18px;border-left:2px solid var(--line)}
+.step b{display:block;font:800 2rem "Bricolage Grotesque",sans-serif;color:var(--hot)}
+.step h3{font-size:1.1rem;margin:4px 0}
+.step p{margin:0;color:var(--muted);font-size:.93rem}
+.contact-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.contact-links a{display:block;border:1px solid var(--line);border-radius:18px;background:var(--surf);padding:20px;text-decoration:none;transition:transform .2s,border-color .2s}
+.contact-links a:hover{transform:translateY(-3px);border-color:var(--hot);color:var(--text)}
+.contact-links small{display:block;margin-bottom:6px;color:var(--muted);font-size:.82rem}
+.contact-links strong{color:var(--text);font-size:1.02rem;font-weight:500;overflow-wrap:anywhere}
+.contact-method{border:1px solid var(--line);border-radius:18px;background:var(--surf);padding:20px}
+.contact-method small{display:block;margin-bottom:6px;color:var(--muted);font-size:.82rem}
+.contact-method strong{color:var(--text);font-size:1.02rem;font-weight:500;overflow-wrap:anywhere}
+.contact-actions{display:flex;gap:16px;margin-top:10px}
+.contact-actions a{color:var(--ice);font-size:.9rem;text-decoration:none}
+.contact-actions a:hover{color:var(--text);text-decoration:underline}
+.contact-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;align-items:start}
+.contact-layout .contact-links{grid-template-columns:1fr}
+.booking-form{display:grid;gap:14px;padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--surf)}
+.booking-form label{display:grid;gap:6px;color:var(--text);font-size:.9rem}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;padding:11px 12px}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{outline:2px solid var(--glow);outline-offset:2px}
+.booking-form textarea{min-height:110px;resize:vertical}
+.booking-form button{border:0;border-radius:10px;background:linear-gradient(100deg,var(--hot),var(--glow));color:white;font:500 1rem "DM Sans",sans-serif;padding:13px 18px;cursor:pointer}
+.booking-form button:hover{filter:brightness(1.08)}
+.booking-form button:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.dip{cursor:pointer;transition:border-color .2s}
+.dip:hover,.dip:focus-visible{border-color:var(--hot);outline:none}
+.dip p.hint{color:var(--hot);font-size:.9rem;margin-top:12px}
+#learned.show{animation:reveal .5s ease-out}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#learned.show{animation:none}}
+.end{height:56px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.funnel{max-width:260px}.b,.b.w3,.b.w4{grid-column:span 6}.experience-card{align-items:flex-start;flex-direction:column;gap:16px}.contact-layout{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+<div>
+<h1>Dewmi<span>Umegha</span></h1>
+<p class="lead">I plan and run digital marketing that gets found, clicked and remembered.</p>
+</div>
+<svg class="funnel" viewBox="0 0 320 300" role="img" aria-label="Marketing funnel illustration">
+<g class="l"><path d="M20 20h280l-34 62H54z" fill="#7c5cff"/></g>
+<g class="l"><path d="M60 96h200l-30 58H90z" fill="#ff5c8a"/></g>
+<g class="l"><path d="M100 168h120l-24 54h-72z" fill="#ffc857"/></g>
+<g class="l"><circle cx="160" cy="258" r="26" fill="#5ee6ff"/></g>
+</svg>
+</div>
+
+<section>
+<h2>How I can help your business</h2>
+<div class="svc">
+<div class="b" style="--c:var(--glow)"><h3>Search engine optimization</h3><p>Keyword research, on-page fixes, backlinks and audits, so customers find you on Google.</p></div>
+<div class="b" style="--c:var(--hot)"><h3>Google Ads campaigns</h3><p>Search, display and video ads set up and reviewed against your goals.</p></div>
+<div class="b" style="--c:var(--ice)"><h3>Social media marketing</h3><p>Strategy, audience management, campaigns and analytics for your pages.</p></div>
+<div class="b" style="--c:var(--sun)"><h3>Content and influencer marketing</h3><p>Content plans, distribution and influencer collaborations that fit your brand.</p></div>
+<div class="b" style="--c:var(--glow)"><h3>Analytics and reporting</h3><p>Google Analytics tracking and clear reports on what is working and what is not.</p></div>
+<div class="b" style="--c:var(--hot)"><h3>Digital strategy</h3><p>Clear goals, a channel strategy and a tactical plan before any money is spent.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Experience</h2>
+<article class="experience-card">
+<div><h3>Digital Marketer</h3><p>Tradezen Gems</p></div>
+<span class="experience-status">Current role</span>
+</article>
+</section>
+
+<section>
+<h2>Campaign case study</h2>
+<article class="campaign-case">
+<h3>Gem and jewellery business sales campaign on Meta Ads</h3>
+<p class="campaign-meta">Facebook and Instagram ads aimed at jewellery buyers aged 18 to 55, using carousel and video ads to bring customers into messaging conversations. Campaign ran 23 Sep to 23 Oct 2026.</p>
+<div class="campaign-stats">
+<div class="campaign-stat" style="--stat-color:var(--ice)"><strong>56,374</strong><span>People reached</span></div>
+<div class="campaign-stat" style="--stat-color:var(--glow)"><strong>82,231</strong><span>Impressions</span></div>
+<div class="campaign-stat" style="--stat-color:var(--hot)"><strong>243</strong><span>Messaging conversations started</span></div>
+<div class="campaign-stat" style="--stat-color:var(--sun)"><strong>Rs 117.26</strong><span>Cost per messaging conversation</span></div>
+</div>
+<figure class="campaign-evidence">
+<img src="campaign-performance.png" alt="Meta Ads Manager campaign performance overview" loading="lazy">
+<figcaption>Meta Ads Manager performance overview, 20 Sep–25 Oct 2026.</figcaption>
+</figure>
+</article>
+</section>
+
+<section>
+<h2>Why work with me</h2>
+<div class="svc">
+<div class="b" style="--c:var(--ice)"><h3>Google certified</h3><p>Certified in Google Ads Search, Display, Creative and Video.</p></div>
+<div class="b" style="--c:var(--sun)"><h3>Full-funnel training</h3><p>Diploma-trained in strategy, SEO, social, content and paid ads, so your channels work together.</p></div>
+<div class="b" style="--c:var(--hot)"><h3>Decisions backed by data</h3><p>Every campaign is tracked and improved using analytics, not guesswork.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Qualification</h2>
+<div class="dip" id="dip" role="button" tabindex="0" aria-expanded="false" aria-controls="learned">
+<div><h3>Digital Marketing Diploma</h3><p>Sri Lanka Institute of Marketing (SLIM)<br>Oct 2025 – Jul 2026</p><p class="hint">Click to see what I learned</p></div>
+<div class="n">4<small>Google Ads certifications</small></div>
+</div>
+</section>
+
+<section id="learned" hidden>
+<h2>What I learned</h2>
+<div class="bento">
+<div class="b" style="--c:var(--hot)"><h3>Strategy and planning</h3><ul><li>Strategy formulation</li><li>Digital tactics and planning</li></ul></div>
+<div class="b" style="--c:var(--ice)"><h3>Social media marketing</h3><ul><li>Campaign management</li><li>Social media analytics</li></ul></div>
+<div class="b" style="--c:var(--sun)"><h3>Content marketing</h3><ul><li>Content strategy, creation and planning</li><li>Influencer marketing</li></ul></div>
+<div class="b" style="--c:var(--glow)"><h3>SEO</h3><ul><li>Keyword research and on-page optimization</li><li>Backlinks and SEO audits</li></ul></div>
+<div class="b" style="--c:var(--hot)"><h3>Paid campaigns and analytics</h3><ul><li>Search, display and video ads</li><li>Google Analytics</li><li>Brand measurement and YouTube channel growth</li></ul></div>
+<div class="b" style="--c:var(--ice)"><h3>Emerging trends</h3><ul><li>Data-driven marketing</li><li>AI and machine learning</li></ul></div>
+</div>
+</section>
+
+<section>
+<h2>Google Ads certifications</h2>
+<div class="certs">
+<div class="cert" style="--c:var(--hot)"><h3>Search</h3><p>Google Ads Search Certification</p></div>
+<div class="cert" style="--c:var(--ice)"><h3>Display</h3><p>Google Ads Display Certification</p></div>
+<div class="cert" style="--c:var(--sun)"><h3>Creative</h3><p>Google Ads Creative Certification</p></div>
+<div class="cert" style="--c:var(--glow)"><h3>Video</h3><p>Google Ads Video Certification</p></div>
+</div>
+</section>
+
+<section>
+<h2>How we would work together</h2>
+<div class="steps">
+<div class="step"><b>1</b><h3>Understand</h3><p>Your business, customers and goals.</p></div>
+<div class="step"><b>2</b><h3>Plan</h3><p>Strategy, channels and a clear content or ad plan.</p></div>
+<div class="step"><b>3</b><h3>Launch</h3><p>Campaigns, content and SEO work go live.</p></div>
+<div class="step"><b>4</b><h3>Measure and improve</h3><p>Reports on results, then adjustments.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Skills</h2>
+<div class="chips">
+<span>SEO and keyword research</span><span>Google Ads (Search, Display, Video)</span><span>Social media strategy</span><span>Campaign management</span><span>Content marketing</span><span>Influencer marketing</span><span>Google Analytics</span><span>Programmatic advertising</span><span>Digital strategy and planning</span>
+</div>
+</section>
+
+<section>
+<h2>Contact</h2>
+<div class="contact-layout">
+<div class="contact-links">
+<div class="contact-method">
+<small>Phone / WhatsApp</small>
+<strong>+94 77 457 8840</strong>
+<div class="contact-actions">
+<a href="tel:+94774578840">Call</a>
+<a href="https://wa.me/94774578840" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</div>
+</div>
+<a href="mailto:dewmiumegha@gmail.com"><small>Email</small><strong>dewmiumegha@gmail.com</strong></a>
+</div>
+<form class="booking-form" action="https://formsubmit.co/dewmiumegha@gmail.com" method="POST">
+<label for="booking-name">Your name</label>
+<input id="booking-name" name="name" type="text" autocomplete="name" required>
+<label for="booking-email">Email address</label>
+<input id="booking-email" name="email" type="email" autocomplete="email" required>
+<label for="booking-details">Message</label>
+<textarea id="booking-details" name="message" placeholder="Write your message here..." required></textarea>
+<input type="hidden" name="_subject" value="New message from your portfolio">
+<button type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<div class="end"></div>
+</div>
+<script>
+(function(){
+var d=document.getElementById('dip'),s=document.getElementById('learned'),h=d.querySelector('.hint');
+function t(){
+var open=s.hidden;
+s.hidden=!open;
+s.classList.toggle('show',open);
+d.setAttribute('aria-expanded',String(open));
+h.textContent=open?'Click to hide':'Click to see what I learned';
+if(open){s.scrollIntoView({behavior:'smooth',block:'start'});}
+}
+d.addEventListener('click',t);
+d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});
+})();
+</script>
+</body>
+</html>
